@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — TorrentBox</title>
+<meta name="description" content="How TorrentBox handles your data. No accounts, no analytics, no ads.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    background:radial-gradient(1000px 560px at 85% -10%,#2b1d5c 0%,transparent 60%),#0b0e17;
+    color:#e8ecf4;
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    line-height:1.65;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid rgba(255,255,255,.09)}
+  .nav{display:flex;align-items:center;gap:10px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:#c4b5fd}
+  .brand img{width:32px;height:32px;border-radius:8px}
+  main{padding:56px 0 80px}
+  h1{font-size:34px;letter-spacing:-.02em;margin-bottom:8px}
+  .updated{color:#a3abc2;font-size:13px;margin-bottom:34px}
+  h2{font-size:19px;margin:32px 0 10px}
+  p,li{color:#c6ccd9;font-size:15px}
+  ul{margin:8px 0 8px 22px}
+  a{color:#c4b5fd}
+  a:hover{text-decoration:underline}
+  .back{display:inline-block;margin-bottom:28px;color:#a3abc2;font-size:14px}
+  footer{border-top:1px solid rgba(255,255,255,.09);padding:26px 0 36px;color:#a3abc2;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="TorrentBox icon">TorrentBox</a>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="index.html">&larr; Back to TorrentBox</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 2026</p>
+
+  <p>TorrentBox is a torrent downloader for Windows developed by N0NVW3. This policy explains what the app accesses on your device and what (if anything) leaves it.</p>
+
+  <h2>What TorrentBox does not collect</h2>
+  <ul>
+    <li>No account or sign-in is required, and the app has no ads.</li>
+    <li>There is no analytics, advertising or tracking SDK in the app.</li>
+    <li>We do not collect, receive or store your personal information on any server of ours.</li>
+  </ul>
+
+  <h2>Internet connections the app makes</h2>
+  <ul>
+    <li><strong>Torrent connections:</strong> to download and upload torrent pieces, the app connects to trackers, DHT bootstrap nodes and other peers in the swarm, as is inherent to the BitTorrent protocol. Other peers can see your IP address and the torrents you are downloading or seeding — this is how BitTorrent works for every client.</li>
+    <li><strong>Update checks:</strong> on startup the app asks GitHub whether a newer TorrentBox release exists. That request sends only your IP address (to GitHub, as with any web request) and the app version, via a standard HTTPS request to the GitHub API.</li>
+  </ul>
+
+  <h2>Files on your device</h2>
+  <ul>
+    <li>The app reads only the <code>.torrent</code> files you choose to open, and magnet links you paste.</li>
+    <li>Downloads are written to the save folder you select (your Downloads folder by default).</li>
+    <li>Settings, torrent state and resume data are stored locally in <code>%LOCALAPPDATA%\TorrentBox</code> on your device. This data never leaves your device except as part of normal torrent traffic described above.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>TorrentBox is a general-purpose utility and is not directed at children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted on this page.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent to the developer via <a href="https://github.com/N0NVW3">github.com/N0NVW3</a>.</p>
+</main>
+<footer>
+  <div class="wrap">&copy; <span id="year">2026</span> N0NVW3 &middot; TorrentBox</div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
